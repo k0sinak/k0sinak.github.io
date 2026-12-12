@@ -9,5 +9,7 @@
   "latest_manifest": null,
   "executable": "Burmalda.exe",
   "cover": "cover.jpg",
-  "banner": "banner.jpg"
+  "banner": "banner.jpg",
+  "icon": "icon.png",
+  "logo": "logo.png"
 }
