@@ -1,0 +1,10 @@
+{
+  "catalog_version": 1,
+  "games": [
+    {
+      "id": "burmalda",
+      "name": "Burmalda",
+      "game_json": "games/burmalda/game.json"
+    }
+  ]
+}

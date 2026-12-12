@@ -1,0 +1,13 @@
+{
+  "id": "burmalda",
+  "name": "Burmalda",
+  "description": "Открытый игровой мир в стилистике мемов.",
+  "developer": "k0sinak",
+  "availability": "unavailable",
+  "release_date": "2027-06-01",
+  "latest_version": "0.1.0",
+  "latest_manifest": null,
+  "executable": "Burmalda.exe",
+  "cover": "cover.jpg",
+  "banner": "banner.jpg"
+}

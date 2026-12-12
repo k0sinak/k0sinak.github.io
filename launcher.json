@@ -1,0 +1,12 @@
+{
+  "name": "k0sinak launcher",
+  "latest_version": "1.0.0",
+  "minimum_version": "1.0.0",
+  "update": {
+    "url": "https://example.com/k0sinak-launcher-1.0.0.zip",
+    "file": "k0sinak-launcher-1.0.0.zip",
+    "size": 0,
+    "sha256": "REPLACE_WITH_REAL_SHA256"
+  },
+  "release_notes": "Первый публичный релиз"
+}
